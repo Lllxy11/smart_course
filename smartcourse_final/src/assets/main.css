@@ -1,0 +1,40 @@
+@import './base.css';
+
+/* 重置基础样式 */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#app {
+  /* 移除宽度限制 */
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 移除桌面端居中与双列布局 */
+@media (min-width: 1024px) {
+  body {
+    display: block; /* 移除flex居中 */
+  }
+  
+  #app {
+    display: block; /* 移除grid双列布局 */
+    padding: 0; /* 移除特殊padding */
+  }
+}
+
+/* 全局页脚优化 */
+.global-footer {
+  /* 确保页脚占满宽度 */
+  width: 100%;
+}
+
+/* 内容区域拉伸 */
+.app-content {
+  flex: 1; /* 填充剩余空间 */
+}
